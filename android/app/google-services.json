@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "554722060270",
+    "firebase_url": "https://fl-android-pro-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fl-android-pro",
+    "storage_bucket": "fl-android-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554722060270:android:4348edd0d059cd86c610ff",
+        "android_client_info": {
+          "package_name": "com.example.fl_android_pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "YOUR-FIREBASE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
